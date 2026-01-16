@@ -25,16 +25,55 @@ video {
 }
 
 .reel-header {
-	position: absolute;
+	display: flex;
+	flex-direction:column;
 	align-items: center;
-	justify-content: space-between;
+	font-family: Tiktok Sans;
+	padding-top: 16px;
+	position: absolute;
 	top: 0;
 	left: 0;
 	right: 0;
-
+	
 	/* Inserisci qui sotto 
 	le tue regole, se necessario. */
+	
 }
+
+/*Addittions*/
+
+.icon {
+	position: absolute;
+	left: 1rem;
+	color: #fff;
+	font-size: larger;
+}
+	
+.icon-search {
+	position: absolute;
+	right: 1rem;
+	color: #fff;	
+	background: transparent;
+	border: none;
+	font-size: larger;
+}
+
+/*/Icon*/
+
+button {
+	color: #ffffff5b;
+	background: transparent;
+	border: none;
+	font-size: 15px;
+}
+
+.for-you{
+	color: #fff;
+	border-bottom: 3px solid ;
+}
+
+/*Button for you*/
+
 
 /* Footer */
 
