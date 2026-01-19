@@ -59,7 +59,7 @@ video {
 	font-size: larger;
 }
 
-/*/Icon*/
+/*/Icon header*/
 
 button {
 	color: #ffffff5b;
@@ -69,7 +69,17 @@ button {
 }
 
 .following {
-	padding: 0 5px;
+	padding-left: 8px;
+}
+
+.following-point {
+	position: relative;
+	background-color: rgba(255, 0, 0, 0.305);
+	color:rgba(255, 0, 0, 0.305);
+	border-radius: 50%;
+	font-size: 5px;
+	right: 5px;
+	top: -15px;
 }
 
 /*/Button header*/
@@ -94,11 +104,18 @@ footer {
 	/* Inserisci qui sotto 
 	le tue regole, se necessario. */
 	
+	
 	.description {
 		font-size: 13px;
 		padding: 10px;
 	}
+
+	.boolean {
+		padding-top: 5px;
+	}
 	
+/*/Description*/
+
 	.icon-ftr {
 		display:flex;
 		justify-content: space-around;
@@ -111,6 +128,33 @@ footer {
 		font-size: 20px;
 	}
 	
+	.white {
+		color:#fff
+	}
+	
+	.button-plus {
+		background-color: #fff;
+		color: black;
+		border-radius: 5px;
+		border: none;
+		border-right: solid fuchsia;
+		border-left: solid cyan;
+		padding-left: 5px;
+		padding-right: 5px;
+	}
+
+	.notices{
+		position:absolute;
+		color: white;
+		top: 60%;
+		right: 27%;
+		font-size: 9px;
+		border-radius: 10px;
+		background-color: red;
+		padding: 1px 5px;
+
+	}
+
 	.select{
 		font-size: 10px;
 	}
@@ -135,15 +179,16 @@ footer {
 
 
 img {
-	width: 50px;
+	width: 40px;
 	border: 2px solid;
 	border-radius: 50%;
 	position: relative;
 }
 
 .plus{
+	color:white;
 	position: absolute;
-	top: 40px;
+	top: 30px;
 	left: 50%;
 	transform: translateX(-50%);
 	background-color: red;
@@ -155,7 +200,8 @@ img {
 /*/Logo*/
 
 .icon-big{
-	font-size: 25px;
+	font-size: 26px;
+	color:#fff;
 }
 
 /*/Button react*/
@@ -170,7 +216,6 @@ da rimuovere una volta concluso
 	min-height: 100px;
 	border: 2px dashed #fff;
 }
---------------------- */
 
 .debug footer {
 	min-width: 100px;
@@ -187,5 +232,6 @@ da rimuovere una volta concluso
 	min-height: 50px;
 	border: 2px dashed #fff;
 }
+--------------------- */
 
 /* --------------------- */
